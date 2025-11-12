@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alumly - Your Dynamic Alumni Network</title>
+    <link rel="stylesheet" href="project.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <script src="project.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="nav-logo">Alumly</a>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="#features" class="nav-link smooth-scroll">Features</a></li>
+                    <li class="nav-item"><a href="#alumni" class="nav-link smooth-scroll">Find Alumni</a></li>
+                    <li class="nav-item"><a href="#stories" class="nav-link smooth-scroll">Stories</a></li>
+                    <li class="nav-item"><a href="#faq" class="nav-link smooth-scroll">FAQ</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link">Login</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link btn btn-primary open-modal-btn">Join Now</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1><span id="typing-effect"></span><span class="cursor">&nbsp;</span></h1>
+                    <p>Connect with alumni from your school to explore careers, get college advice, and build your future network. No resumes, just real conversations.</p>
+                    <a href="#alumni" class="btn btn-accent smooth-scroll">Start Exploring</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features-section">
+             <div class="container">
+                <h2 class="section-title">An Ecosystem for Growth</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🔍</div>
+                        <h3>Smart Search</h3>
+                        <p>Instantly find alumni by industry, university, or even by specific skills you want to learn about.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🤝</div>
+                        <h3>Mentorship Hub</h3>
+                        <p>Request 1-on-1 mentorship sessions with experienced grads who are eager to help you succeed.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🗓</div>
+                        <h3>Exclusive Events</h3>
+                        <p>Join virtual Q&As, skill-building workshops, and networking events you won't find anywhere else.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="alumni" class="featured-alumni">
+            <div class="container">
+                <h2 class="section-title">Meet Your Alumni</h2>
+                <div class="filter-controls">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="tech">Tech</button>
+                    <button class="filter-btn" data-filter="arts">Arts & Design</button>
+                    <button class="filter-btn" data-filter="medicine">Medicine</button>
+                    <button class="filter-btn" data-filter="business">Business</button>
+                </div>
+                <div class="alumni-grid">
+                    <article class="alumni-card" data-category="tech"><img src="https://i.pravatar.cc/150?img=25" alt="Profile of Priya Sharma" class="alumni-avatar"><h3 class="alumni-name">Priya Sharma</h3><p class="alumni-info">Grad '22 | Software Engineer @ Google</p><button class="btn btn-secondary">View Profile</button></article>
+                    <article class="alumni-card" data-category="business"><img src="https://i.pravatar.cc/150?img=32" alt="Profile of Ben Carter" class="alumni-avatar"><h3 class="alumni-name">Ben Carter</h3><p class="alumni-info">Grad '20 | Founder @ EcoThreads</p><button class="btn btn-secondary">View Profile</button></article>
+                    <article class="alumni-card" data-category="medicine"><img src="https://i.pravatar.cc/150?img=5" alt="Profile of Aisha Khan" class="alumni-avatar"><h3 class="alumni-name">Aisha Khan</h3><p class="alumni-info">Grad '23 | Pre-Med @ Johns Hopkins</p><button class="btn btn-secondary">View Profile</button></article>
+                    <article class="alumni-card" data-category="arts"><img src="https://i.pravatar.cc/150?img=11" alt="Profile of Leo Martinez" class="alumni-avatar"><h3 class="alumni-name">Leo Martinez</h3><p class="alumni-info">Grad '21 | Graphic Designer @ Spotify</p><button class="btn btn-secondary">View Profile</button></article>
+                    <article class="alumni-card" data-category="tech"><img src="https://i.pravatar.cc/150?img=56" alt="Profile of Chloe Chen" class="alumni-avatar"><h3 class="alumni-name">Chloe Chen</h3><p class="alumni-info">Grad '23 | UX/UI Intern @ Apple</p><button class="btn btn-secondary">View Profile</button></article>
+                     <article class="alumni-card" data-category="medicine"><img src="https://i.pravatar.cc/150?img=40" alt="Profile of Sam Jones" class="alumni-avatar"><h3 class="alumni-name">Sam Jones</h3><p class="alumni-info">Grad '19 | Registered Nurse @ City Hospital</p><button class="btn btn-secondary">View Profile</button></article>
+                </div>
+            </div>
+        </section>
+
+        <section id="stories" class="stories-section">
+            <div class="container">
+                <h2 class="section-title">Success Stories</h2>
+                <div class="carousel-container">
+                    <div class="carousel-track">
+                        <div class="carousel-slide"><p class="story-quote">"Through Alumly, I connected with a graphic designer who reviewed my portfolio. Her feedback was a game-changer for my college applications!"</p><h4 class="story-author">- Maya Rivera, Class of '25</h4></div>
+                        <div class="carousel-slide"><p class="story-quote">"I was completely lost about what to major in. A 30-minute chat with an alum in biotech opened my eyes to a career I didn't even know existed."</p><h4 class="story-author">- David Chen, Class of '24</h4></div>
+                        <div class="carousel-slide"><p class="story-quote">"The 'Nailing Your College Essay' workshop was amazing. I felt so much more confident hitting 'submit' after getting advice from grads who'd been through it all."</p><h4 class="story-author">- Fatima Al-Jamil, Class of '24</h4></div>
+                    </div>
+                    <button class="carousel-button prev-btn">❮</button>
+                    <button class="carousel-button next-btn">❯</button>
+                    <div class="carousel-dots"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="faq-section">
+            <div class="container">
+                <h2 class="section-title">Got Questions?</h2>
+                <div class="faq-accordion">
+                    <div class="faq-item"><button class="faq-question"><span>Is Alumly free for students?</span><span class="faq-icon">+</span></button><div class="faq-answer"><p>Yes! Alumly is completely free for all current students and recent graduates of partner schools. Our mission is to make mentorship and networking accessible to everyone.</p></div></div>
+                    <div class="faq-item"><button class="faq-question"><span>How is this different from LinkedIn?</span><span class="faq-icon">+</span></button><div class="faq-answer"><p>Alumly is a private, closed network exclusively for your school. It's a safer, more focused environment designed for mentorship and advice-seeking, not just job hunting.</p></div></div>
+                    <div class="faq-item"><button class="faq-question"><span>What kind of questions can I ask alumni?</span><span class="faq-icon">+</span></button><div class="faq-answer"><p>Anything you're curious about! Examples include: "What's it really like to be a software engineer?", "What did you do in high school to prepare for pre-med?", or "Can you look at my design portfolio?".</p></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container">
+                <h2>Ready to Build Your Future?</h2>
+                <p>Join thousands of students and alumni connecting on Alumly today.</p>
+                <a href="#" class="btn btn-accent btn-large open-modal-btn">Sign Up For Free</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <a href="#" class="nav-logo">Alumly</a>
+                <p class="copyright">&copy; 2025 Alumly. Connect. Grow. Succeed.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="signup-modal" class="modal-container hidden">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close-btn">&times;</button>
+            <h2>Create Your Alumly Account</h2>
+            <p>It's free and only takes a minute.</p>
+            <form id="signup-form" novalidate>
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="e.g., Alex Chen" required>
+                    <small class="error-message"></small>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="you@school.edu" required>
+                    <small class="error-message"></small>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="8+ characters" required minlength="8">
+                    <small class="error-message"></small>
+                </div>
+                <div class="form-group">
+                    <label for="confirm-password">Confirm Password</label>
+                    <input type="password" id="confirm-password" name="confirm-password" placeholder="Re-enter password" required>
+                    <small class="error-message"></small>
+                </div>
+                <button type="submit" class="btn btn-accent form-submit-btn">Create Account</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
